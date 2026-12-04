@@ -1,0 +1,15 @@
+{
+    "version":  "1.5.5",
+    "tag":  "v1.5.5",
+    "released_at":  "2026-12-04",
+    "notes_summary":  "قسم الصيانة العام للأجهزة، قطع الغيار، الضمان، عمولات الفنيين، وتحديث روابط التحميل التلقائي",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.5/SajdaPOS-Setup-1.5.5.exe",
+    "windows_setup_size_mb":  34.1,
+    "windows_setup_sha256":  "3D08275BE164759AB5A3D07D066254FBE5A740353C1D157DD08EBAC08979DAB5",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.5/SajdaPOS-Windows-Portable-1.5.5.zip",
+    "windows_portable_size_mb":  47.1,
+    "windows_portable_sha256":  "15FEA590E4E07BA00A87F86B6B2E03825F0C654CDDDD2FE6F338745FAB3435FE",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.5/SajdaPOS-Android-1.5.5.apk",
+    "android_apk_size_mb":  86.3,
+    "android_apk_sha256":  "93DD1FE16B160D231E74CE3C8B3026A164A7B943CFB5236A547F27A06595B2E2"
+}
