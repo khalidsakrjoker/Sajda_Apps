@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.6",
-    "tag":  "v1.5.6",
+    "version":  "1.5.7",
+    "tag":  "v1.5.7",
     "released_at":  "2026-12-07",
-    "notes_summary":  "إدارة العملاء والموردين وشيتات Excel/PDF، السجل الشامل، إضافة العميل من البيع F9، وتصحيح التكاليف بأثر رجعي",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.6/SajdaPOS-Setup-1.5.6.exe",
-    "windows_setup_size_mb":  34.2,
-    "windows_setup_sha256":  "C5A1668B45E0828623BD9F6B6A093785D47ED992ECC67B5838249AD86373E122",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.6/SajdaPOS-Windows-Portable-1.5.6.zip",
-    "windows_portable_size_mb":  47.2,
-    "windows_portable_sha256":  "ED0B9C8E40A6BFAD60FCF68065C8A8892C0E234B974295B2D24C1C41A7F30589",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.6/SajdaPOS-Android-1.5.6.apk",
-    "android_apk_size_mb":  86.7,
-    "android_apk_sha256":  "FF396935F0CAB524DD0DA24577611A8A01C1D89C8E3CCD188FA7AF9DEAFC111B"
+    "notes_summary":  "منظومة الشحن وCOD وشركات الشحن، توحيد ملف العميل بالبيع والصيانة والشحن بأثر رجعي، تصدير واستيراد Excel الحقيقي (.xlsx) بنماذج جاهزة، ونسخة المالك بالصيانة",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.7/SajdaPOS-Setup-1.5.7.exe",
+    "windows_setup_size_mb":  34.3,
+    "windows_setup_sha256":  "C054C81FB98425C03F84C5BD39FAF7E236F93650A52A2F5EC312E057F1A8B91F",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.7/SajdaPOS-Windows-Portable-1.5.7.zip",
+    "windows_portable_size_mb":  47.4,
+    "windows_portable_sha256":  "F728FE40716D6C690A76489BC7CE7CD81FB672D77753F04EC71154E483A96E49",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.7/SajdaPOS-Android-1.5.7.apk",
+    "android_apk_size_mb":  88.5,
+    "android_apk_sha256":  "A3CFEE26863D9F8C19B2EBD14506072C67E12A71DE3E87B97C907E80EAF813D2"
 }
