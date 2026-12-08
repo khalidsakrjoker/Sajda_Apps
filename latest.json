@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.7",
-    "tag":  "v1.5.7",
-    "released_at":  "2026-12-07",
-    "notes_summary":  "منظومة الشحن وCOD وشركات الشحن، توحيد ملف العميل بالبيع والصيانة والشحن بأثر رجعي، تصدير واستيراد Excel الحقيقي (.xlsx) بنماذج جاهزة، ونسخة المالك بالصيانة",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.7/SajdaPOS-Setup-1.5.7.exe",
-    "windows_setup_size_mb":  34.3,
-    "windows_setup_sha256":  "C054C81FB98425C03F84C5BD39FAF7E236F93650A52A2F5EC312E057F1A8B91F",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.7/SajdaPOS-Windows-Portable-1.5.7.zip",
-    "windows_portable_size_mb":  47.4,
-    "windows_portable_sha256":  "F728FE40716D6C690A76489BC7CE7CD81FB672D77753F04EC71154E483A96E49",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.7/SajdaPOS-Android-1.5.7.apk",
-    "android_apk_size_mb":  88.5,
-    "android_apk_sha256":  "A3CFEE26863D9F8C19B2EBD14506072C67E12A71DE3E87B97C907E80EAF813D2"
+    "version":  "1.5.8",
+    "tag":  "v1.5.8",
+    "released_at":  "2026-12-08",
+    "notes_summary":  "تطوير تجربة شحن COD وإضافة الشركات، صلاحية الكاشير والمخازن لإضافة الأصناف برصيدها الافتتاحي، تتبع السيريال وIMEI للموبايلات، ومشاركة فواتير البيع والشراء والمرتجعات",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.8/SajdaPOS-Setup-1.5.8.exe",
+    "windows_setup_size_mb":  34.4,
+    "windows_setup_sha256":  "DFCAE75765B1C3C8829D02CF1E973D9EE77E14933BBDD55DE3DCBBD9A932CAC4",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.8/SajdaPOS-Windows-Portable-1.5.8.zip",
+    "windows_portable_size_mb":  47.5,
+    "windows_portable_sha256":  "EED6BB525876C5C34A94B6E242C7FA1E5BEA2EBD8CD4E8E1B27B37E66728B038",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.8/SajdaPOS-Android-1.5.8.apk",
+    "android_apk_size_mb":  89,
+    "android_apk_sha256":  "B026A73F3216E52590C6BE67FD9D9DDC4597DAD053850C4619E27451A66D8A40"
 }
