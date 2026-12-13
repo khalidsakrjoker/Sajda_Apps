@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.8",
-    "tag":  "v1.5.8",
-    "released_at":  "2026-12-08",
-    "notes_summary":  "تطوير تجربة شحن COD وإضافة الشركات، صلاحية الكاشير والمخازن لإضافة الأصناف برصيدها الافتتاحي، تتبع السيريال وIMEI للموبايلات، ومشاركة فواتير البيع والشراء والمرتجعات",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.8/SajdaPOS-Setup-1.5.8.exe",
+    "version":  "1.5.9",
+    "tag":  "v1.5.9",
+    "released_at":  "2026-12-13",
+    "notes_summary":  "أرشفة الأصناف واستعادتها، شفافية صافي الربح ودقة الموردين، صوت الباركود، صرف قطع الصيانة من المخزون، فلاتر COD، إصلاح ملفات PDF، وروابط كشف الحساب الحية",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.9/SajdaPOS-Setup-1.5.9.exe",
     "windows_setup_size_mb":  34.4,
-    "windows_setup_sha256":  "DFCAE75765B1C3C8829D02CF1E973D9EE77E14933BBDD55DE3DCBBD9A932CAC4",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.8/SajdaPOS-Windows-Portable-1.5.8.zip",
-    "windows_portable_size_mb":  47.5,
-    "windows_portable_sha256":  "EED6BB525876C5C34A94B6E242C7FA1E5BEA2EBD8CD4E8E1B27B37E66728B038",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.8/SajdaPOS-Android-1.5.8.apk",
-    "android_apk_size_mb":  89,
-    "android_apk_sha256":  "B026A73F3216E52590C6BE67FD9D9DDC4597DAD053850C4619E27451A66D8A40"
+    "windows_setup_sha256":  "613BC81A031086C6024E9C3C096B733D4F476C961A555663512E9E73DAF309E8",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.9/SajdaPOS-Windows-Portable-1.5.9.zip",
+    "windows_portable_size_mb":  47.6,
+    "windows_portable_sha256":  "9E238957014B956BE7BA7DB539A1D2F34598A0CEF39AF6DB355BF83F31C75997",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.9/SajdaPOS-Android-1.5.9.apk",
+    "android_apk_size_mb":  89.6,
+    "android_apk_sha256":  "054774079E07FBC5ED9C80E0E0716F622E62D131F9D4D74828F0A4FEC86B55FD"
 }
