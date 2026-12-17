@@ -23,7 +23,7 @@
 | الحزمة | الصيغة | الحجم | طريقة التشغيل | رابط التنزيل المباشر |
 | :--- | :---: | :---: | :--- | :---: |
 | **تطبيق الأندرويد (APK)** | `.apk` | 89.88 MB | تثبيت مباشر على كافة هواتف وأجهزة كاشير أندرويد | [**تحميل تطبيق الأندرويد (APK)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Android-1.5.10.apk) |
-| **المثبت القياسي للويندوز (Setup)** | `.exe` | 16.45 MB | تثبيت رسمي مع أيقونة سطح المكتب وقائمة ابدأ | [**تحميل المثبت (Setup)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Setup-1.5.10.exe) |
+| **المثبت القياسي للويندوز (Setup)** | `.exe` | 16.46 MB | تثبيت رسمي مع أيقونة سطح المكتب وقائمة ابدأ | [**تحميل المثبت (Setup)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Setup-1.5.10.exe) |
 | **النسخة المحمولة للويندوز (Portable)** | `.zip` | 19.79 MB | فك الضغط وتشغيل فوراً من الفلاشة بدون تثبيت | [**تحميل المحمول (Portable)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Windows-Portable-1.5.10.zip) |
 
 > 💡 **ملاحظة:** النسخة المحمولة (Portable) مجهزة بكافة مكتبات Microsoft Visual C++ Runtime داخلياً، وتعمل على أي جهاز ويندوز خام أو بيئات Windows Sandbox دون الحاجة لتثبيت أي برامج أو طلب صلاحيات مسؤول (Admin).
@@ -36,13 +36,13 @@
 
 ```text
 # SajdaPOS-Android-1.5.10.apk
-SHA-256: 1D41A348E46F971EAEF60760D094C2490ECF1D2D769948864A4E465AB7880209
+SHA-256: FA74AB3F37A2049D0FCF6140C62D53D706655B1315C73EB8961222D55AD437C3
 
 # SajdaPOS-Setup-1.5.10.exe
-SHA-256: FD3F1409B6D71C372E0A303165F48D421A0BE58CCFEA2376F18FDE532D353825
+SHA-256: AAD357835212F9B26C9726F5A98FCE58F1542D4E3EFEC75534FC5B800DE5EB2A
 
 # SajdaPOS-Windows-Portable-1.5.10.zip
-SHA-256: 52629E23C439601929CEEB6B5D30C3EB6368AC93C592A394D7B61000E4EBB571
+SHA-256: 539CF851AF6B6761B5C5520682B75B3EAE37C2A1DB803EC73F22F0CD58BFF0D9
 ```
 
 ---

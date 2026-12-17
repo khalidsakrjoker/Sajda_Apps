@@ -5,11 +5,11 @@
     "notes_summary":  "توحيد رصيد الخزينة ودرج الكاشير (مصدر حقيقة واحد)، فتح الوردية بمعرفة الرصيد والجرد الأعمى للموظف، خيارات الإغلاق الإلزامية، التحويل في الاتجاهين ووجهات السحب الثلاث، وسجل حركات النقدية مع العكس الآمن",
     "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Setup-1.5.10.exe",
     "windows_setup_size_mb":  16.5,
-    "windows_setup_sha256":  "FD3F1409B6D71C372E0A303165F48D421A0BE58CCFEA2376F18FDE532D353825",
+    "windows_setup_sha256":  "AAD357835212F9B26C9726F5A98FCE58F1542D4E3EFEC75534FC5B800DE5EB2A",
     "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Windows-Portable-1.5.10.zip",
     "windows_portable_size_mb":  19.8,
-    "windows_portable_sha256":  "52629E23C439601929CEEB6B5D30C3EB6368AC93C592A394D7B61000E4EBB571",
+    "windows_portable_sha256":  "539CF851AF6B6761B5C5520682B75B3EAE37C2A1DB803EC73F22F0CD58BFF0D9",
     "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Android-1.5.10.apk",
     "android_apk_size_mb":  89.9,
-    "android_apk_sha256":  "1D41A348E46F971EAEF60760D094C2490ECF1D2D769948864A4E465AB7880209"
+    "android_apk_sha256":  "FA74AB3F37A2049D0FCF6140C62D53D706655B1315C73EB8961222D55AD437C3"
 }

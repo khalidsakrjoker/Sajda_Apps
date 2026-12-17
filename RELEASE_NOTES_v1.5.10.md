@@ -40,6 +40,6 @@
 
 | الحزمة | المنصة | الحجم | بصمة SHA-256 | رابط التنزيل المباشر |
 | :--- | :---: | :---: | :--- | :---: |
-| `SajdaPOS-Android-1.5.10.apk` | أندرويد (الهواتف وكاشير) | 89.88 MB | `1D41A348E46F971EAEF60760D094C2490ECF1D2D769948864A4E465AB7880209` | [**تحميل APK**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Android-1.5.10.apk) |
-| `SajdaPOS-Setup-1.5.10.exe` | ويندوز (مثبت رسمي) | 16.45 MB | `FD3F1409B6D71C372E0A303165F48D421A0BE58CCFEA2376F18FDE532D353825` | [**تحميل Setup**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Setup-1.5.10.exe) |
-| `SajdaPOS-Windows-Portable-1.5.10.zip` | ويندوز (نسخة محمولة) | 19.79 MB | `52629E23C439601929CEEB6B5D30C3EB6368AC93C592A394D7B61000E4EBB571` | [**تحميل Portable**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Windows-Portable-1.5.10.zip) |
+| `SajdaPOS-Android-1.5.10.apk` | أندرويد (الهواتف وكاشير) | 89.88 MB | `FA74AB3F37A2049D0FCF6140C62D53D706655B1315C73EB8961222D55AD437C3` | [**تحميل APK**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Android-1.5.10.apk) |
+| `SajdaPOS-Setup-1.5.10.exe` | ويندوز (مثبت رسمي) | 16.46 MB | `AAD357835212F9B26C9726F5A98FCE58F1542D4E3EFEC75534FC5B800DE5EB2A` | [**تحميل Setup**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Setup-1.5.10.exe) |
+| `SajdaPOS-Windows-Portable-1.5.10.zip` | ويندوز (نسخة محمولة) | 19.79 MB | `539CF851AF6B6761B5C5520682B75B3EAE37C2A1DB803EC73F22F0CD58BFF0D9` | [**تحميل Portable**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Windows-Portable-1.5.10.zip) |
