@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.9",
-    "tag":  "v1.5.9",
-    "released_at":  "2026-12-13",
-    "notes_summary":  "أرشفة الأصناف واستعادتها، شفافية صافي الربح ودقة الموردين، صوت الباركود، صرف قطع الصيانة من المخزون، فلاتر COD، إصلاح ملفات PDF، وروابط كشف الحساب الحية",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.9/SajdaPOS-Setup-1.5.9.exe",
-    "windows_setup_size_mb":  34.4,
-    "windows_setup_sha256":  "613BC81A031086C6024E9C3C096B733D4F476C961A555663512E9E73DAF309E8",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.9/SajdaPOS-Windows-Portable-1.5.9.zip",
-    "windows_portable_size_mb":  47.6,
-    "windows_portable_sha256":  "9E238957014B956BE7BA7DB539A1D2F34598A0CEF39AF6DB355BF83F31C75997",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.9/SajdaPOS-Android-1.5.9.apk",
-    "android_apk_size_mb":  89.6,
-    "android_apk_sha256":  "054774079E07FBC5ED9C80E0E0716F622E62D131F9D4D74828F0A4FEC86B55FD"
+    "version":  "1.5.10",
+    "tag":  "v1.5.10",
+    "released_at":  "2026-12-17",
+    "notes_summary":  "توحيد رصيد الخزينة ودرج الكاشير (مصدر حقيقة واحد)، فتح الوردية بمعرفة الرصيد والجرد الأعمى للموظف، خيارات الإغلاق الإلزامية، التحويل في الاتجاهين ووجهات السحب الثلاث، وسجل حركات النقدية مع العكس الآمن",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Setup-1.5.10.exe",
+    "windows_setup_size_mb":  16.5,
+    "windows_setup_sha256":  "FD3F1409B6D71C372E0A303165F48D421A0BE58CCFEA2376F18FDE532D353825",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Windows-Portable-1.5.10.zip",
+    "windows_portable_size_mb":  19.8,
+    "windows_portable_sha256":  "52629E23C439601929CEEB6B5D30C3EB6368AC93C592A394D7B61000E4EBB571",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.10/SajdaPOS-Android-1.5.10.apk",
+    "android_apk_size_mb":  89.9,
+    "android_apk_sha256":  "1D41A348E46F971EAEF60760D094C2490ECF1D2D769948864A4E465AB7880209"
 }
