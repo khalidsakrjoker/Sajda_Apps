@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.11",
-    "tag":  "v1.5.11",
-    "released_at":  "2026-12-18",
-    "notes_summary":  "تحليل مصادر السيولة المتاحة (المبيعات، الصيانة، الشحن، التمويل والمسحوبات) مع عرض تفاصيل كل بند بالضغط، سجل حركات النقدية الموحد للدرج والخزينة مع إيداع وسحب المالك المباشر والإيداع البنكي، فصل أرصدة البنوك والمحافظ، وروابط نظيفة لبوابة كشف الحساب بدون (#) مع تحسينات التجاوب على الموبايل",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.11/SajdaPOS-Setup-1.5.11.exe",
+    "version":  "1.5.12",
+    "tag":  "v1.5.12",
+    "released_at":  "2026-12-22",
+    "notes_summary":  "إصلاح حفظ السيريالات بالكامل للمالك وعند تعديل فواتير الشراء، إعداد قفل المخزون الافتتاحي بالكتالوج، إظهار المتوفر بالمخزن داخل المشتريات، تحذيرات السحب بالسالب وأثر التسويات على صافي الربح، تطوير بطاقة الوردية على الموبايل، وتصحيح مطابقة السيولة في وضع الوردية الحالية",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.12/SajdaPOS-Setup-1.5.12.exe",
     "windows_setup_size_mb":  16.5,
-    "windows_setup_sha256":  "0946FA9C657B9A2D0E053B32FE15FBB4C9A39ED343406CAC8DBCD594225E6251",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.11/SajdaPOS-Windows-Portable-1.5.11.zip",
-    "windows_portable_size_mb":  19.8,
-    "windows_portable_sha256":  "4F026A577F53C1F703AF48F689F17FB2F7B408981ABA3E1DA99BEC207EF279EF",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.11/SajdaPOS-Android-1.5.11.apk",
-    "android_apk_size_mb":  90.3,
-    "android_apk_sha256":  "37EA69EA7ADA64F4D274D41DBE505E2C6899316B05955C08BBAC744515F10F75"
+    "windows_setup_sha256":  "23BF1AB7CD55458066FD4F008B2EDBB32DB59301BC43AFBE9D9F6076459E71F8",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.12/SajdaPOS-Windows-Portable-1.5.12.zip",
+    "windows_portable_size_mb":  19.9,
+    "windows_portable_sha256":  "7853263D6287F65847D18209AFAAD87205770C98CE6E14E2A6D0C6DAC0A8B320",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.12/SajdaPOS-Android-1.5.12.apk",
+    "android_apk_size_mb":  90.4,
+    "android_apk_sha256":  "49A21F27B5A79BF1AABF9A08E2B8C7B65823917E3B793E02197E6C7020BB52C8"
 }
