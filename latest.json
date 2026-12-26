@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.13",
-    "tag":  "v1.5.13",
-    "released_at":  "2026-12-25",
-    "notes_summary":  "إعادة تصميم كروت البنوك والمحافظ الإلكترونية على الموبايل لتظهر الأسماء والأرقام وعناوين إنستاباي والشارات بوضوح تام بدون التفاف عمودي أو قصّ",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.13/SajdaPOS-Setup-1.5.13.exe",
+    "version":  "1.5.14",
+    "tag":  "v1.5.14",
+    "released_at":  "2026-12-26",
+    "notes_summary":  "منع تكرار الفواتير أثناء المزامنة الفورية، نافذة تفصيل تكلفة البضاعة المباعة (COGS Drill-Down) لاكتشاف أخطاء التسعير والتكلفة فوراً، إصلاح قراءة الفاصلة العربية للألوف وتحذير التكلفة الشاذة، وزر رجوع (Back) مباشر في كل الشاشات على الكمبيوتر والموبايل",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.14/SajdaPOS-Setup-1.5.14.exe",
     "windows_setup_size_mb":  16.5,
-    "windows_setup_sha256":  "85AFD9E85AC69E3A50E40731F0D72525867779C4C4DF68972A187B0C026D2DB8",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.13/SajdaPOS-Windows-Portable-1.5.13.zip",
+    "windows_setup_sha256":  "29DE29DFDFC2C008103AC5921CCD0A7F095C07AA74B975585CAC3BD7F427CFC2",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.14/SajdaPOS-Windows-Portable-1.5.14.zip",
     "windows_portable_size_mb":  19.9,
-    "windows_portable_sha256":  "41DE374556A829E697724D1D4C7CB996BB26B0B145D2C0869D96A293364CD684",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.13/SajdaPOS-Android-1.5.13.apk",
-    "android_apk_size_mb":  90.4,
-    "android_apk_sha256":  "269EF98A463843A13C085EEFA03059783D55A3B74602DF9C67DEFD1C3640BBA1"
+    "windows_portable_sha256":  "351837D4B69F7D233A7866B376A013C8D739631F520E7AF7F405626B9FF06906",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.14/SajdaPOS-Android-1.5.14.apk",
+    "android_apk_size_mb":  90.6,
+    "android_apk_sha256":  "12A6421BE745460F3A1DD0613AD19D231DAC25E2CB1969FECF44BD7071B7DEDA"
 }
