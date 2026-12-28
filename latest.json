@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.14",
-    "tag":  "v1.5.14",
-    "released_at":  "2026-12-26",
-    "notes_summary":  "منع تكرار الفواتير أثناء المزامنة الفورية، نافذة تفصيل تكلفة البضاعة المباعة (COGS Drill-Down) لاكتشاف أخطاء التسعير والتكلفة فوراً، إصلاح قراءة الفاصلة العربية للألوف وتحذير التكلفة الشاذة، وزر رجوع (Back) مباشر في كل الشاشات على الكمبيوتر والموبايل",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.14/SajdaPOS-Setup-1.5.14.exe",
+    "version":  "1.5.15",
+    "tag":  "v1.5.15",
+    "released_at":  "2026-12-28",
+    "notes_summary":  "إقلاع لحظي وسريع على الموبايل والكمبيوتر مع مزامنة متوازية، جعل بطاقات الخزينة والدرج والسيولة والوردية تفاعلية مع فتح فواتير المبيعات من السجل الموحد وتفصيل حركات الوردية الواحدة، وتوضيح مصدر رصيد الدرج المغلق وتوجيه تغذية المالك تلقائياً لوردية الكاشير المفتوحة",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Setup-1.5.15.exe",
     "windows_setup_size_mb":  16.5,
-    "windows_setup_sha256":  "29DE29DFDFC2C008103AC5921CCD0A7F095C07AA74B975585CAC3BD7F427CFC2",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.14/SajdaPOS-Windows-Portable-1.5.14.zip",
+    "windows_setup_sha256":  "8D29E2F1338659EFCAE30765198AB3E267165E3DB0AB37F6008D5AA248C788B5",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Windows-Portable-1.5.15.zip",
     "windows_portable_size_mb":  19.9,
-    "windows_portable_sha256":  "351837D4B69F7D233A7866B376A013C8D739631F520E7AF7F405626B9FF06906",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.14/SajdaPOS-Android-1.5.14.apk",
-    "android_apk_size_mb":  90.6,
-    "android_apk_sha256":  "12A6421BE745460F3A1DD0613AD19D231DAC25E2CB1969FECF44BD7071B7DEDA"
+    "windows_portable_sha256":  "5DED1DC2DD620CD4E7E45C506F260A7BD72C33390559428157E877D49EB38C16",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Android-1.5.15.apk",
+    "android_apk_size_mb":  90.8,
+    "android_apk_sha256":  "C62F26C8B33B0341C4F2570FEB15E036489CB7F05AE2F978168E6D02AEDF00D7"
 }
