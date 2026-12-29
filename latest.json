@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.15",
-    "tag":  "v1.5.15",
-    "released_at":  "2026-12-28",
-    "notes_summary":  "إقلاع لحظي وسريع على الموبايل والكمبيوتر مع مزامنة متوازية، جعل بطاقات الخزينة والدرج والسيولة والوردية تفاعلية مع فتح فواتير المبيعات من السجل الموحد وتفصيل حركات الوردية الواحدة، وتوضيح مصدر رصيد الدرج المغلق وتوجيه تغذية المالك تلقائياً لوردية الكاشير المفتوحة",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Setup-1.5.15.exe",
-    "windows_setup_size_mb":  16.5,
-    "windows_setup_sha256":  "8D29E2F1338659EFCAE30765198AB3E267165E3DB0AB37F6008D5AA248C788B5",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Windows-Portable-1.5.15.zip",
-    "windows_portable_size_mb":  19.9,
-    "windows_portable_sha256":  "5DED1DC2DD620CD4E7E45C506F260A7BD72C33390559428157E877D49EB38C16",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Android-1.5.15.apk",
-    "android_apk_size_mb":  90.8,
-    "android_apk_sha256":  "C62F26C8B33B0341C4F2570FEB15E036489CB7F05AE2F978168E6D02AEDF00D7"
+    "version":  "1.5.16",
+    "tag":  "v1.5.16",
+    "released_at":  "2026-12-29",
+    "notes_summary":  "ميزة الصيانة والسوفت وير الخارجي لدى الغير (الترحيل 072) مع ربط الموردين والتقارير والسيولة بدون تسريب التكلفة للعميل، إصلاح ثبات تفعيل قسم الصيانة عند الفتح البارد وحفظ الإعدادات المعدّلة فقط، تعميم عبارة مُقيد آجل (على الحساب) في إيصالات المبيعات والصيانة وإصلاح اتجاه العملة والضمان في PDF، تقسيم السداد في تسليم الصيانة، وتحسين شاشة الشحن وتفاصيل الصيانة على الموبايل",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.16/SajdaPOS-Setup-1.5.16.exe",
+    "windows_setup_size_mb":  16.6,
+    "windows_setup_sha256":  "29233163163F52C9DCAECCA3EF1675B38AC0B5CC240D4E573231F38BC758C627",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.16/SajdaPOS-Windows-Portable-1.5.16.zip",
+    "windows_portable_size_mb":  20,
+    "windows_portable_sha256":  "0E2A0B4A27F3290151BC21C3FF498221C4196237773627EEBEA74D044684528E",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.16/SajdaPOS-Android-1.5.16.apk",
+    "android_apk_size_mb":  91.2,
+    "android_apk_sha256":  "F3A2CEAE3024A486BBAD21CB3ED4A8BCEB7358CB6465016E2CBDFB47ECB90A45"
 }

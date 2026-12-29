@@ -4,9 +4,9 @@
 ### Official Application Releases & Distribution Hub
 
 [![Official Website](https://img.shields.io/badge/الموقع_الرسمي-sajdapos.com-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sajdapos.com)
-[![Current Version](https://img.shields.io/badge/الإصدار_الحالي-v1.5.15-0ea5e9?style=for-the-badge&logo=tag&logoColor=white)](https://github.com/khalidsakrjoker/Sajda_Apps/releases/tag/v1.5.15)
-[![Platform Windows](https://img.shields.io/badge/ويندوز-Windows_10_/_11_(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khalidsakrjoker/Sajda_Apps/releases/tag/v1.5.15)
-[![Platform Android](https://img.shields.io/badge/أندرويد-Android_8.0+-34A853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/khalidsakrjoker/Sajda_Apps/releases/tag/v1.5.15)
+[![Current Version](https://img.shields.io/badge/الإصدار_الحالي-v1.5.16-0ea5e9?style=for-the-badge&logo=tag&logoColor=white)](https://github.com/khalidsakrjoker/Sajda_Apps/releases/tag/v1.5.16)
+[![Platform Windows](https://img.shields.io/badge/ويندوز-Windows_10_/_11_(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khalidsakrjoker/Sajda_Apps/releases/tag/v1.5.16)
+[![Platform Android](https://img.shields.io/badge/أندرويد-Android_8.0+-34A853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/khalidsakrjoker/Sajda_Apps/releases/tag/v1.5.16)
 [![License](https://img.shields.io/badge/الترخيص-تجاري_/_Commercial-amber?style=for-the-badge)](https://sajdapos.com/#pricing)
 
 <p align="center">
@@ -18,13 +18,13 @@
 
 </div>
 
-## 📥 روابط التحميل المباشرة — الإصدار المستقر (v1.5.15)
+## 📥 روابط التحميل المباشرة — الإصدار المستقر (v1.5.16)
 
 | الحزمة | الصيغة | الحجم | طريقة التشغيل | رابط التنزيل المباشر |
 | :--- | :---: | :---: | :--- | :---: |
-| **تطبيق الأندرويد (APK)** | `.apk` | 90.79 MB | تثبيت مباشر على كافة هواتف وأجهزة كاشير أندرويد | [**تحميل تطبيق الأندرويد (APK)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Android-1.5.15.apk) |
-| **المثبت القياسي للويندوز (Setup)** | `.exe` | 16.53 MB | تثبيت رسمي مع أيقونة سطح المكتب وقائمة ابدأ | [**تحميل المثبت (Setup)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Setup-1.5.15.exe) |
-| **النسخة المحمولة للويندوز (Portable)** | `.zip` | 19.90 MB | فك الضغط وتشغيل فوراً من الفلاشة بدون تثبيت | [**تحميل المحمول (Portable)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.15/SajdaPOS-Windows-Portable-1.5.15.zip) |
+| **تطبيق الأندرويد (APK)** | `.apk` | 91.2 MB | تثبيت مباشر على كافة هواتف وأجهزة كاشير أندرويد | [**تحميل تطبيق الأندرويد (APK)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.16/SajdaPOS-Android-1.5.16.apk) |
+| **المثبت القياسي للويندوز (Setup)** | `.exe` | 16.57 MB | تثبيت رسمي مع أيقونة سطح المكتب وقائمة ابدأ | [**تحميل المثبت (Setup)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.16/SajdaPOS-Setup-1.5.16.exe) |
+| **النسخة المحمولة للويندوز (Portable)** | `.zip` | 19.96 MB | فك الضغط وتشغيل فوراً من الفلاشة بدون تثبيت | [**تحميل المحمول (Portable)**](https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.16/SajdaPOS-Windows-Portable-1.5.16.zip) |
 
 > 💡 **ملاحظة:** النسخة المحمولة (Portable) مجهزة بكافة مكتبات Microsoft Visual C++ Runtime داخلياً، وتعمل على أي جهاز ويندوز خام أو بيئات Windows Sandbox دون الحاجة لتثبيت أي برامج أو طلب صلاحيات مسؤول (Admin).
 
@@ -35,14 +35,14 @@
 للتحقق من سلامة وأصالة الملفات المحملة وعدم تعرضها لأي تعديل:
 
 ```text
-# SajdaPOS-Android-1.5.15.apk
-SHA-256: C62F26C8B33B0341C4F2570FEB15E036489CB7F05AE2F978168E6D02AEDF00D7
+# SajdaPOS-Android-1.5.16.apk
+SHA-256: F3A2CEAE3024A486BBAD21CB3ED4A8BCEB7358CB6465016E2CBDFB47ECB90A45
 
-# SajdaPOS-Setup-1.5.15.exe
-SHA-256: 8D29E2F1338659EFCAE30765198AB3E267165E3DB0AB37F6008D5AA248C788B5
+# SajdaPOS-Setup-1.5.16.exe
+SHA-256: 29233163163F52C9DCAECCA3EF1675B38AC0B5CC240D4E573231F38BC758C627
 
-# SajdaPOS-Windows-Portable-1.5.15.zip
-SHA-256: 5DED1DC2DD620CD4E7E45C506F260A7BD72C33390559428157E877D49EB38C16
+# SajdaPOS-Windows-Portable-1.5.16.zip
+SHA-256: 0E2A0B4A27F3290151BC21C3FF498221C4196237773627EEBEA74D044684528E
 ```
 
 ---
