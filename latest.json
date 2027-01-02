@@ -1,15 +1,15 @@
 {
-    "version":  "1.5.17",
-    "tag":  "v1.5.17",
-    "released_at":  "2026-12-31",
-    "notes_summary":  "سياسة تسليم وإغلاق الوردية الاختيارية (الترحيل 073) بكلمة مرور المالك وإلزام الإنترنت، وضوح فرق مجمل الربح وصافي الربح مع جعل تصحيح الرصيد بدون أثر ربحي افتراضياً، إعادة تنظيم البنوك والمحافظ (الداخل / الخارج / الصافي وكشف الحركات والأرشفة الآمنة وتصفير الرصيد الداخلي)، وحقل سبب وتفاصيل المصنعية في تذاكر وإيصالات الصيانة",
-    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.17/SajdaPOS-Setup-1.5.17.exe",
+    "version":  "1.5.18",
+    "tag":  "v1.5.18",
+    "released_at":  "2027-01-02",
+    "notes_summary":  "تحديث سريع (v1.5.18): إظهار الرصيد الداخلي الحالي داخل نافذة تصفير / تسوية البنوك والمحافظ، مع تنبيه واضح عندما يكون الرصيد مُصفّراً بالفعل، ورسالة تأكيد تعرض القيمة (من إلى) وتوضح أن أرقام الداخل / الخارج تبقى كسجل تاريخي",
+    "windows_setup_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.18/SajdaPOS-Setup-1.5.18.exe",
     "windows_setup_size_mb":  16.6,
-    "windows_setup_sha256":  "16938D9C680CB4E1C8961648964456C4DEF1FA926211F139A44C4274C38E110B",
-    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.17/SajdaPOS-Windows-Portable-1.5.17.zip",
+    "windows_setup_sha256":  "C87EDAD9DBD7D3DAB89770C916D7C1E63D673ACF6A37B1001EA0FA5CE914C0E0",
+    "windows_portable_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.18/SajdaPOS-Windows-Portable-1.5.18.zip",
     "windows_portable_size_mb":  20,
-    "windows_portable_sha256":  "5323C75ECB0ABD33E7217859401A7CB785CF16FD16A72DD2AB54EE3B410F6077",
-    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.17/SajdaPOS-Android-1.5.17.apk",
-    "android_apk_size_mb":  91.4,
-    "android_apk_sha256":  "F8C897B09A53EB07B18A68B9FB1CE740D60F1BB122EAB7801B42F303F65C35B4"
+    "windows_portable_sha256":  "4898CA31719847F8A40B5151A2D65481086821B8EFAF3CC608C0584A7AFDB1FD",
+    "android_apk_url":  "https://github.com/khalidsakrjoker/Sajda_Apps/releases/download/v1.5.18/SajdaPOS-Android-1.5.18.apk",
+    "android_apk_size_mb":  91.5,
+    "android_apk_sha256":  "96F790FF5F2BF9C9ED7261854BE9018DBB1F1CEB2CEC5A09E8C03F920AEC8C30"
 }
